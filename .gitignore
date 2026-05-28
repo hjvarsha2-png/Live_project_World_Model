@@ -1,0 +1,20 @@
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# VS Code / Editors
+.vscode/
+.idea/
+*.suo
+*.ntuser
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
