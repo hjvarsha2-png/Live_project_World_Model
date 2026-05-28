@@ -14,12 +14,12 @@ Our project was built and documented by a dedicated team of 6 members:
 
 | Name | Role | Contribution Focus |
 | :--- | :--- | :--- |
-| **[H J Varsha]** | **Project Lead & Architecture Designer** | Project coordination, notebook structuring, VAE-RNN-Controller integration. |
-| **[Karthik H G]** | **Vision Model (V) Engineer** | Variational Autoencoder (VAE) implementation and latent space analysis. |
-| **[Maanya R Pavanje]** | **Memory Model (M) Engineer** | Recurrent Neural Network (RNN/LSTM) setup and next-state prediction tuning. |
-| **[Manne Chinmayeeshree ]** | **Controller (C) Optimizer** | Action selection policy and reinforcement learning integration. |
-| **[Rakesh Ravi Kavale]** | **Interactive UI & Sim Developer** | Designing IPyWidgets widgets and markdown animations inside notebooks. |
-| **[Hidayath C S]** | **Documentation & QA Lead** | Code profiling, writing setup guidelines, repository management. |
+| **H J Varsha** | **Project Lead & Architecture Designer** | Project coordination, notebook structuring, VAE-RNN-Controller integration. |
+| **Karthik H G** | **Vision Model (V) Engineer** | Variational Autoencoder (VAE) implementation and latent space analysis. |
+| **Maanya R Pavanje** | **Memory Model (M) Engineer** | Recurrent Neural Network (RNN/LSTM) setup and next-state prediction tuning. |
+| **Manne Chinmayeeshree ** | **Controller (C) Optimizer** | Action selection policy and reinforcement learning integration. |
+| **Rakesh Ravi Kavale** | **Interactive UI & Sim Developer** | Designing IPyWidgets widgets and markdown animations inside notebooks. |
+| **Hidayath C S** | **Documentation & QA Lead** | Code profiling, writing setup guidelines, repository management. |
 
 
 ---
